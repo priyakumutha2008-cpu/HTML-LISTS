@@ -1,0 +1,12 @@
+<html>
+<head>
+<title> HTML list </title>
+</head> <body>
+<h2> example of html list </h2>
+<ul>
+<li> HTML </li>
+<li> css </li>
+<li> javascript </li>
+</ul>
+</body> </html>
+

@@ -1,0 +1,11 @@
+<! DOCTYPE html>
+<html>
+<head>
+      <title> first website</title>
+      body { 
+     font-family: Arial;
+     text- align: center;
+     <background- color: #f0f0f0;
+     padding: 50px;
+      }       
+    
